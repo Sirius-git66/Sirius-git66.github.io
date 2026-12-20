@@ -1,108 +1,17 @@
 {
-  "last_updated": "2026-12-19 09:09",
+  "last_updated": "2026-12-20 09:09",
   "items": [
     {
-      "title": "Western Natural Gas Prices Slide, Pipeline Relief Remains Uneven",
-      "link": "https://naturalgasintel.com/news/western-natural-gas-prices-slide-pipeline-relief-remains-uneven/",
-      "summary": "Natural gas spot prices across the Permian Basin and much of the West retreated Friday ahead of a shift toward colder weather, with transportation constraints easing on two major pipelines while another extended restrictions through the weekend.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Robust LNG Demand May Not Avert a Natural Gas Storage Glut",
-      "link": "https://naturalgasintel.com/news/robust-lng-demand-may-not-avert-a-natural-gas-storage-glut/",
-      "summary": "Natural gas futures extended losses Friday, with selling pressure intensifying in spring contracts amid concerns that sluggish winter heating demand could leave the market awash in supply heading into the injection season.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Shrinking Christmas Cold Leaves Natural Gas Bulls With Little to Unwrap",
-      "link": "https://naturalgasintel.com/news/shrinking-christmas-cold-leaves-natural-gas-bulls-with-little-to-unwrap/",
-      "summary": "Natural gas bulls hoping for some holiday cheer from heating demand might get little more than a stocking stuffer after weather forecasts took some of the bite out of a brief Christmas cooldown.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Natural Gas Prices Struggle for Momentum as Demand Fails to Impress",
-      "link": "https://naturalgasintel.com/news/natural-gas-prices-struggle-for-momentum-as-demand-fails-to-impress/",
-      "summary": "Seasonally soft fundamentals sent New York Mercantile Exchange natural gas futures and benchmark spot prices lower at midday on Friday.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "TotalEnergies Supercharges Rio Grande LNG Expansion With Equity, Offtake Deals",
-      "link": "https://naturalgasintel.com/news/totalenergies-supercharges-rio-grande-lng-expansion-with-equity-offtake-deals/",
-      "summary": "TotalEnergies, the top US LNG exporter, is taking additional stakes in the Rio Grande LNG project that developer NextDecade said would significantly advance expansion plans at the site in South Texas.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform",
-      "link": "https://naturalgasintel.com/news/southwest-socal-natural-gas-spot-prices-outperform/",
-      "summary": "Daily cash prices for natural gas traded in the Southwestern states of Nevada and Arizona — as well as Southern California — were relatively steady and notably stronger than the national average through the first half of December, supported by pocket",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Mexico’s Bravo LNG Gains Urgency With Global Buyers Seeking  US Natural Gas",
-      "link": "https://naturalgasintel.com/news/mexicos-bravo-lng-gains-urgency-with-global-buyers-seeking-us-natural-gas/",
-      "summary": "Growing demand from global  buyers seeking to diversify natural gas supply amid geopolitical uncertainty could speed development of a second LNG Alliance-backed export project in Mexico, this time on the Gulf Coast.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Lake Charles LNG Revived as Souki’s Phoenix Partners With Energy Transfer",
-      "link": "https://naturalgasintel.com/news/lake-charles-lng-revived-as-soukis-phoenix-partners-with-energy-transfer/",
-      "summary": "LNG industry pioneer Charif Souki is teaming with Energy Transfer (ET) to revive the Lake Charles LNG export project, betting that Permian Basin producers could underpin a new generation of US export projects.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Exports Prop Up South Central Natural Gas Forwards as Mild Weather Lingers",
-      "link": "https://naturalgasintel.com/news/exports-prop-up-south-central-natural-gas-forwards-as-mild-weather-lingers/",
-      "summary": "Growing export and industrial demand lent support to South Central forward natural gas prices this week, even as persistently mild weather suppressed heating consumption in the nation’s largest winter gas markets.",
-      "source": "Natural Gas Intel",
-      "published": "Recent"
-    },
-    {
-      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-      "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery o",
+      "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+      "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+      "summary": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 5",
       "source": "OilPrice.com",
       "published": "Recent"
     },
     {
-      "title": "U.S. Oil Drilling Continues to Increase",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
-      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 612, up 70 from this same time last year",
-      "source": "OilPrice.com",
-      "published": "Recent"
-    },
-    {
-      "title": "Iran's Factories Lose Power as Gas Shortages Worsen",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
-      "summary": "Iran is keeping universities closed and cutting electricity to industrial parks for as many as three days a week as natural gas shortages worsen, with some of the production capacity lost during the war not expected to recover until 2028. Iran's Nati",
-      "source": "OilPrice.com",
-      "published": "Recent"
-    },
-    {
-      "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
-      "summary": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was last week, however recouping a $7-per-barrel mid-week drop. Iranian attacks on navigati",
-      "source": "OilPrice.com",
-      "published": "Recent"
-    },
-    {
-      "title": "Angola’s Oil Production Dips Below Government Target",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
-      "summary": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to revive output two years after it left OPEC. Angola’s crude oil ",
-      "source": "OilPrice.com",
-      "published": "Recent"
-    },
-    {
-      "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-      "summary": "Chinese and Indian refiners demand flexibility and exemption clauses in the 2027 term contracts with the Middle Eastern producers following this year’s disruption to supplies amid the Iran war, industry sources have told Reuters. Just two weeks befor",
+      "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+      "link": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
+      "summary": "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin, if broader development proposals are approved. However, enviro",
       "source": "OilPrice.com",
       "published": "Recent"
     }
